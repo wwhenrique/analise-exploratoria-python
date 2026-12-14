@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.venv/
+# dados brutos: documente a fonte no data/README.md em vez de versionar arquivos grandes
+
